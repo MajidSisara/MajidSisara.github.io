@@ -88,6 +88,17 @@ window.RESEARCH = [
     ],
     credit: "Figure 1 from Mohammadian, …, Abbasi Sisara, et al., <i>J. Magn. Reson. Imaging</i> 2023;57:1702–1712. © 2022 International Society for Magnetic Resonance in Medicine."
   },
+     {
+    title: "Learning dexterity under fatigue",
+    image: "assets/img/research/dexterity-fatigue-journal.jpg",
+    summary:
+      "Does practicing a skill while fatigued change what the nervous system learns? Twenty-four young women practiced a spring-compression dexterity task after fatiguing or non-fatiguing pinch contractions, then repeated it 48 hours later. Both groups improved, but the fatigued group lost the usual gain in force stability, and its alpha-band intermuscular coherence (FDI–APB) stayed elevated two days later while beta-band coherence did not change. Skill can improve under fatigue, but the nervous system keeps a different control strategy.",
+    tags: ["Dexterity", "Intermuscular coherence", "EMG", "Motor learning", "Neuromuscular fatigability"],
+    links: [
+      { label: "Read the paper", url: "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2026.2013195/abstract" }
+    ],
+    credit: "Figures 1 and 4A from Bertucco, Abbasi Sisara, et al., <i>Frontiers in Systems Neuroscience</i> 2026, 20:2013195. CC BY."
+  },
    {
     title: "Temperament traits and the neural cost of choice",
     image: "assets/img/research/temperament-choice-fmri.png",
