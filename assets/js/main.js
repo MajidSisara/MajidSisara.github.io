@@ -30,8 +30,8 @@
   $("hero-name").textContent = P.name;
   $("hero-title").textContent = P.title;
   $("hero-affil").innerHTML = esc(P.affiliation) +
-   // (P.advisor ? `<br>Advisor: <a href="${esc(P.advisor.url)}" target="_blank">${esc(P.advisor.name)}</a>` : "");
-    (P.advisor ? `<br>Lab: <a href="${esc(P.advisor.url)}" target="_blank">${esc(P.advisor.name)}</a>` : "");
+    (P.lab ? `<br>Lab: <a href="${esc(P.lab.url)}" target="_blank">${esc(P.lab.name)}</a>` : "") +
+    (P.advisor ? `<br>Advisor: <a href="${esc(P.advisor.url)}" target="_blank">${esc(P.advisor.name)}</a>` : "");
   $("hero-tagline").textContent = P.tagline;
   $("hero-photo").src = P.photo;
   $("hero-links").innerHTML = socialLinks(true);
