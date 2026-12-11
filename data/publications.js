@@ -69,7 +69,7 @@ window.PUBLICATIONS = [
     links: []
   },
   {
-    type: "submitted", year: 2026, selected: true,
+    type: "journal", year: 2026, selected: true,
     title: "Dexterity-dependent bilateral brain networks in monozygotic twins discordant for traumatic brain injury: An fMRI case report",
     authors: "Abbasi Sisara, M., Azadjou, H., Cohen, S., Liu, C. Y., Diaz-Arrastia, R., Duncan, D., & Valero-Cuevas, F. J.",
     venue: "Under review",
@@ -79,8 +79,8 @@ window.PUBLICATIONS = [
     type: "submitted", year: 2026, selected: true,
     title: "Structure versus dynamics: Regional diffusion metrics detect traumatic brain injury while DTI-ALPS tracks recovery",
     authors: "Abbasi Sisara, M., Liu, C. Y., Diaz-Arrastia, R., & Valero-Cuevas, F. J.",
-    venue: "Under review — Neurology",
-    links: []
+    venue: "Frontiers in Systems Neuroscience, 20, 2013195",
+    links: [{ label: "DOI", url: "https://doi.org/10.3389/fnsys.2026.2013195" }]
   },
   {
     type: "submitted", year: 2026,
