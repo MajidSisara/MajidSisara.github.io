@@ -7,7 +7,7 @@ window.PROFILE = {
   title: "Ph.D. Candidate · Computational Neuroscientist",
   affiliation: "Division of Biokinesiology and Physical Therapy, University of Southern California",
   lab: { name: "Brain-Body Dynamics Lab", url: "https://valerolab.org/" },
-  advisor: { name: "Prof. Francisco J. Valero-Cuevas", url: "https://valerolab.org/" },
+  advisor: { name: "Prof. Francisco J. Valero-Cuevas", url: "https://scholar.google.com/citations?hl=en&user=nq85o3QAAAAJ" },
   photo: "assets/img/profile.png",
   cv: "files/Majid_Abbasi_Sisara_CV.pdf",
 
