@@ -7,13 +7,13 @@ window.PROFILE = {
   title: "Ph.D. Candidate · Computational Neuroscientist",
   affiliation: "Division of Biokinesiology and Physical Therapy, University of Southern California",
   lab: { name: "Brain-Body Dynamics Lab", url: "https://valerolab.org/" },
-  advisor: { name: "Prof. Francisco J. Valero-Cuevas", url: "https://valerolab.org/" },
+  lab: { name: "Brain-Body Dynamics Lab", url: "https://valerolab.org/" },
   photo: "assets/img/profile.png",
   cv: "files/Majid_Abbasi_Sisara_CV.pdf",
 
   // Short line shown under your name in the top banner
   tagline:
-    "I study how the brain controls the body — and what changes after injury and neurodegeneration — using diffusion MRI, fMRI, EEG, EMG, and machine learning.",
+    "I study how the brain controls the body — and what changes after injury and neurodegeneration — using diffusion MRI, fMRI, EEG, ECoG, LFP, EMG, and machine learning.",
 
   // Paragraphs for the "About" section (add or remove entries freely)
   about: [
