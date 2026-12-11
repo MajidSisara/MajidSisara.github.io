@@ -17,6 +17,13 @@ window.PUBLICATIONS = [
     venue: "Alzheimer's & Dementia, 22(3), e71118",
     links: [{ label: "DOI", url: "https://doi.org/10.1002/alz.71118" }]
   },
+     {
+    type: "journal", year: 2026, selected: true,
+    title: "Dexterous skill acquisition under neuromuscular fatigability leaves a lasting frequency-specific signature in the common neural drive to hand muscles",
+    authors: "Bertucco, M., Abbasi Sisara, M., Benamati, A., Trinchi, M., Cesari, P., & Valero-Cuevas, F. J.",
+    venue: "Frontiers in Systems Neuroscience, 20, 2013195",
+    links: [{ label: "DOI", url: "https://doi.org/10.3389/fnsys.2026.2013195" }]
+  },
   {
     type: "journal", year: 2025,
     title: "fMRI features in recent suicide attempters performing the future imagination task",
@@ -69,7 +76,7 @@ window.PUBLICATIONS = [
     links: []
   },
   {
-    type: "journal", year: 2026, selected: true,
+    type: "submitted", year: 2026, selected: true,
     title: "Dexterity-dependent bilateral brain networks in monozygotic twins discordant for traumatic brain injury: An fMRI case report",
     authors: "Abbasi Sisara, M., Azadjou, H., Cohen, S., Liu, C. Y., Diaz-Arrastia, R., Duncan, D., & Valero-Cuevas, F. J.",
     venue: "Under review",
@@ -79,8 +86,8 @@ window.PUBLICATIONS = [
     type: "submitted", year: 2026, selected: true,
     title: "Structure versus dynamics: Regional diffusion metrics detect traumatic brain injury while DTI-ALPS tracks recovery",
     authors: "Abbasi Sisara, M., Liu, C. Y., Diaz-Arrastia, R., & Valero-Cuevas, F. J.",
-    venue: "Frontiers in Systems Neuroscience, 20, 2013195",
-    links: [{ label: "DOI", url: "https://doi.org/10.3389/fnsys.2026.2013195" }]
+    venue: "Under review — Brain Injury",
+    links: []
   },
   {
     type: "submitted", year: 2026,
@@ -89,13 +96,7 @@ window.PUBLICATIONS = [
     venue: "Under review — IEEE",
     links: []
   },
-  {
-    type: "submitted", year: 2026,
-    title: "Dexterous skill acquisition under neuromuscular fatigability leaves a lasting frequency-specific signature in the common neural drive to hand muscles",
-    authors: "Bertucco, M., Abbasi Sisara, M., Benamati, A., Trinchi, M., Cesari, P., & Valero-Cuevas, F. J.",
-    venue: "Under review — Frontiers in Systems Neuroscience",
-    links: []
-  },
+
 
   // ---------------------------- Preprints ----------------------------
   {
