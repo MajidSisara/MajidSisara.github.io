@@ -73,9 +73,9 @@ window.TEACHING = [
 ];
 
 window.TALKS = [
-  { date: "Dec 2026", title: "Can we read the brain?", where: "Khaneh Iran, Los Angeles, CA" },
-    { date: "Nov 2026", title: "AI and Brain–Computer Interfaces: Connecting the human mind to intelligent machines (with Dr. Mohsen Attaran)", where: "Talangor, Los Angeles, CA", video: "https://www.youtube.com/watch?v=nIrW68RTsTw" },
-  { date: "Jun 2026", title: "Human Brain Mapping: a window from brain to mind", where: "Talangor, Los Angeles, CA" },
+  { date: "Dec 2026", title: "Can we read the brain?", where: "Khaneh Iran, Los Angeles, CA", video: "https://www.youtube.com/watch?v=IIyQXq-jSNo"},
+  { date: "Nov 2026", title: "AI and Brain–Computer Interfaces: Connecting the human mind to intelligent machines (with Dr. Mohsen Attaran)", where: "Talangor, Los Angeles, CA", video: "https://www.youtube.com/watch?v=nIrW68RTsTw" },
+  { date: "Jun 2026", title: "Human Brain Mapping: a window from brain to mind", where: "Talangor, Los Angeles, CA", video: "https://www.youtube.com/watch?v=oGVc0Tewf9I"},
   { date: "Feb 2021", title: "DTI-based Alzheimer's disease classification (webinar)", where: "Brain Mapping Laboratory, Iran" },
   { date: "Jan 2021", title: "fMRI experiment design (workshop)", where: "Brain Mapping Laboratory, Tehran" },
   { date: "Jul 2020", title: "Introduction to task design in fMRI (webinar)", where: "Brain Mapping Laboratory, Iran" },
