@@ -60,11 +60,16 @@ window.EXPERIENCE = [
 ];
 
 window.TEACHING = [
-  { role: "Teaching Assistant", course: "Musculoskeletal Anatomy Lab; Special Topics in Therapeutic Exercise", org: "USC", dates: "2022 – 2026" },
+  { role: "Teaching Team", course: "Musculoskeletal Anatomy Lab", org: "University of Southern California", dates: "2022 – 2026" },
+  { role: "Teaching Assistant", course: "Special Topics in Therapeutic Exercise", org: "University of Southern California", dates: "2022 – 2026" },
   { role: "Instructor", course: "Linear Control Lab", org: "Sharif University of Technology", dates: "2017 – 2019" },
-  { role: "Instructor", course: "Bioinstrumentation; Troubleshooting of Medical Equipment (+ labs)", org: "University of Applied Science and Technology", dates: "Spring 2017" },
+  { role: "Instructor", course: "Bioinstrumentation (+ labs)", org: "University of Applied Science and Technology", dates: "Spring 2017" },
+  { role: "Instructor", course: "Troubleshooting of Medical Equipment (+ labs)", org: "University of Applied Science and Technology", dates: "Spring 2017" },
   { role: "Teaching Assistant", course: "Physiological Systems Modeling", org: "Sharif University of Technology", dates: "Fall 2014" },
-  { role: "Teaching Assistant", course: "Signals & Systems, Electronic & Electrical Circuits, Microprocessors, C Programming", org: "Sahand University of Technology", dates: "2010 – 2013" }
+  { role: "Teaching Assistant", course: "Signals & Systems", org: "Tabriz University of Technology", dates: "2010 – 2013" },
+  { role: "Teaching Assistant", course: "Electronic & Electrical Circuits", org: "Tabriz University of Technology", dates: "2010 – 2013" },
+  { role: "Teaching Assistant", course: "Microprocessors", org: "Tabriz University of Technology", dates: "2010 – 2013" },
+  { role: "Teaching Assistant", course: "C Programming", org: "Tabriz University of Technology", dates: "2010 – 2013" }
 ];
 
 window.TALKS = [
