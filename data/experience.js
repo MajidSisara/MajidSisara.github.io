@@ -6,7 +6,7 @@
 // Short dated updates shown near the top. Newest first. Keep ~5–8.
 window.NEWS = [
   { date: "Dec 2026", text: "Talk: \"Can we read the brain?\" (Khaneh Iran, Los Angeles)." },
-  { date: "Nov 2026", text: "Gave a shared talk with Dr. Mohsen Attaran on AI and brain–computer interfaces (Talangor, Los Angeles)." },
+    { date: "Nov 2026", text: "Gave a shared talk with Dr. Mohsen Attaran on AI and brain–computer interfaces (Talangor, Los Angeles). <a href=\"https://www.youtube.com/watch?v=nIrW68RTsTw\" target=\"_blank\">▶ Watch the talk</a>" },
   { date: "Jun 2026", text: "Talk: \"Human Brain Mapping: a window from brain to mind\" (Talangor, Los Angeles)." },
   { date: "2026", text: "G-ALPS, a DTI index for cognitive decline and aging, published in <em>Alzheimer's &amp; Dementia</em>." },
   { date: "Nov 2025", text: "Presented the identical-twins TBI dexterity study at SfN 2025, San Diego." },
@@ -74,7 +74,7 @@ window.TEACHING = [
 
 window.TALKS = [
   { date: "Dec 2026", title: "Can we read the brain?", where: "Khaneh Iran, Los Angeles, CA" },
-  { date: "Nov 2026", title: "AI and Brain–Computer Interfaces: Connecting the human mind to intelligent machines (with Dr. Mohsen Attaran)", where: "Talangor, Los Angeles, CA" },
+    { date: "Nov 2026", title: "AI and Brain–Computer Interfaces: Connecting the human mind to intelligent machines (with Dr. Mohsen Attaran)", where: "Talangor, Los Angeles, CA", video: "https://www.youtube.com/watch?v=nIrW68RTsTw" },
   { date: "Jun 2026", title: "Human Brain Mapping: a window from brain to mind", where: "Talangor, Los Angeles, CA" },
   { date: "Feb 2021", title: "DTI-based Alzheimer's disease classification (webinar)", where: "Brain Mapping Laboratory, Iran" },
   { date: "Jan 2021", title: "fMRI experiment design (workshop)", where: "Brain Mapping Laboratory, Tehran" },
