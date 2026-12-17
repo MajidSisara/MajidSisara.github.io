@@ -106,7 +106,7 @@
   $("teaching-list").innerHTML = (window.TEACHING || []).map((t) =>
     `<li><b>${esc(t.course)}</b><span class="meta">${esc(t.role)} · ${esc(t.org)} · ${esc(t.dates)}</span></li>`).join("");
   $("talks-list").innerHTML = (window.TALKS || []).map((t) =>
-    `<li><b>${esc(t.title)}</b><span class="meta">${esc(t.where)} · ${esc(t.date)}</span></li>`).join("");
+    `<li><b>${esc(t.title)}</b><span class="meta">${esc(t.where)} · ${esc(t.date)}${t.video ? ` · <a href="${esc(t.video)}" target="_blank">▶ Watch</a>` : ""}</span></li>`).join("");
   $("service-list").innerHTML = (window.SERVICE || []).map((s) => `<li>${esc(s)}</li>`).join("");
 
   // ---------- contact / footer ----------
